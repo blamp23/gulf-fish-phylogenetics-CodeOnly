@@ -1,0 +1,4 @@
+"0","rm(list = ls())"
+"0","set.seed(1)"
+"0",""
+"0","library(MASS)"
